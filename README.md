@@ -1,219 +1,12 @@
-<div align="center">
 
-# Hi, I'm Sachin Siddhartha 👋
-
-### Solo Full-Stack & Mobile Developer  
-### Creator of Knowzup — A Multimedia Knowledge & Problem Sharing Platform
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Self-Taught+Developer;Full-Stack+Engineer;React+Native+Developer;Backend+Architecture+Enthusiast;Building+Knowzup+Solo;AI+%2B+Semantic+Search+Explorer" />
-
-</div>
-
----
-
-# 🚀 About Me
-
-I'm an 17-year-old self-taught developer from India passionate about:
-
-- Full-stack engineering
-- Mobile app development
-- Backend architecture
-- Multimedia systems
-- AI-powered search systems
-- Product engineering
-- Performance optimization
-- Building large-scale platforms from scratch
-
-I started learning development independently and built real-world systems instead of only following tutorials.
-
-My biggest project is **Knowzup** — a multimedia knowledge-sharing and problem-solving platform designed to help users share knowledge using:
-
-- Text
-- Images
-- Videos
-- (Future audio support)
-
-I developed the platform solo on a **government-gifted 2011 HP laptop** with almost zero budget.
-
----
-
-# 🌍 Knowzup
-
-### Multimedia Knowledge & Problem Sharing Platform
-
-🔗 Website: https://knowzup.rf.gd
-
-Knowzup is designed to combine:
-- knowledge sharing,
-- multimedia communication,
-- technical discussions,
-- creator interaction,
-- and community-driven learning
-
-into one ecosystem.
-
-Instead of limiting users to plain text, Knowzup allows users to communicate visually and interactively.
-
----
-
-# ✨ Core Features Developed
-
-## 📌 Multimedia Posting System
-
-Users can create:
-- Text posts
-- Image posts
-- Video posts
-
-Future updates will also support:
-- Audio content
-
----
-
-## 💬 Multimedia Reply System
-
-Replies support:
-- Text
-- Images
-- Videos
-
-This allows users to:
-- explain problems visually,
-- provide tutorials,
-- demonstrate solutions,
-- and share knowledge more effectively.
-
----
-
-## 🧠 Structured Content Architecture
-
-Knowzup separates content types for better discovery and sorting.
-
-Users can create:
-- Questions
-- Answers
-- General posts
-
-Replies are also categorized separately.
-
-This improves:
-- search quality,
-- content organization,
-- user experience,
-- and feed relevance.
-
----
-
-## 🔥 Reputation & Voting System
-
-Implemented systems for:
-- Upvotes / downvotes
-- Reputation scoring
-- Community trust indicators
-
-Each user builds credibility through contributions.
-
----
-
-## 🎯 Semantic Search Engine
-
-Developed:
-- Vector-embedded semantic search
-- AI-based search suggestions
-- Intelligent discovery systems
-
-The platform is focused on understanding content meaning instead of only matching keywords.
-
----
-
-## 🤖 AI Integration
-
-Integrated AI systems for:
-- Content summaries
-- Search assistance
-- Related content suggestions
-- External support links
-
----
-
-## 🔔 Notification Systems
-
-Built:
-- Push notifications
-- In-app notifications
-- Email reminders & notifications
-
----
-
-## 🎥 Custom Video Player
-
-Developed customized video playback systems focused on:
-- better UX,
-- multimedia interaction,
-- and performance optimization.
-
----
-
-## 🛡️ Backend Security Systems
-
-Implemented:
-- JWT authentication
-- Refresh token flow
-- Rate limiting
-- Protected APIs
-- Admin controls
-- Moderation systems
-
-Security has been heavily prioritized from the beginning.
-
----
-
-## ⚙️ Additional Features
-
-- Google One Tap Sign-In
-- Email authentication
-- OTA updates
-- Crashlytics integration
-- Analytics systems
-- Save/bookmark system
-- User profiles
-- Channel pages
-- Follow system
-- Copyright reporting
-- Reporting & moderation
-- Feedback systems
-- Feature request systems
-- Help & support infrastructure
-- Settings management
-- Dark & light themes
-- Clean minimalist UI architecture
-
-And many more systems still under development.
-
----
-
-# 🛠️ Tech Stack
-
-## Frontend
-- React Native
-- Expo Bare Workflow
-- TypeScript
-- JavaScript
-
-## Backend
-- Node.js
-- Express.js
-- REST APIs
-
-## Database
 <div align="center">
 
 # Hi, I'm Sachin Siddhartha 👋
 
 ### Solo Full-Stack & Mobile Developer
-### Creator of Knowzup — A Social Knowledge Sharing & Learning Platform
+### Creator of [Knowzup](https://knowzup.com) — A Social Knowledge Sharing & Learning Platform
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Self-Taught+Developer;Full-Stack+Developer;React+Native+Developer;Backend+Architecture+Enthusiast;Building+Knowzup+Solo;AI+%2B+Semantic+Search+Explorer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Self-Taught+Developer;Full-Stack+Developer;React+Native+Developer;Backend+Architecture+Enthusiast;Building+Knowzup+Solo;AI+%26+Semantic+Search+Explorer" />
 
 </div>
 
@@ -221,25 +14,25 @@ And many more systems still under development.
 
 # 🚀 About Me
 
-I'm a self-taught developer from India and the founder of **Knowzup**.
+I'm a self-taught developer from India and the solo developer behind **Knowzup**.
 
 I enjoy building real-world software and working across the entire development stack, from mobile interfaces and backend APIs to databases, authentication, search systems, and multimedia infrastructure.
 
-My main areas of interest include:
+My areas of interest include:
 
-- Full-stack development
-- Mobile application development
-- Backend architecture
-- Database systems
-- Multimedia systems
-- Search and information retrieval
-- AI integration
-- Performance optimization
-- Product engineering
+- Full-Stack Development
+- Mobile Application Development
+- Backend Architecture
+- Database Design
+- Multimedia Systems
+- Search & Information Retrieval
+- AI Integration
+- Performance Optimization
+- Product Engineering
 
-My biggest project is **Knowzup**, a social knowledge sharing and learning platform that I've been building independently.
+I've been independently developing Knowzup, learning software engineering through practical implementation, experimentation, and solving real-world technical problems.
 
-A lot of the early development was done on an old **2011 HP laptop**, with a very limited budget.
+A significant part of my early development journey took place on an old **2011 HP laptop**, with extremely limited resources and budget.
 
 ---
 
@@ -247,41 +40,36 @@ A lot of the early development was done on an old **2011 HP laptop**, with a ver
 
 ### Social Knowledge Sharing & Learning Platform
 
-🔗 **Website:** https://knowzup.rf.gd
+🔗 **Website:** https://knowzup.com
 
-Knowzup is designed to make knowledge sharing and learning more flexible.
+Knowzup is a platform designed to make knowledge sharing and learning more flexible through different forms of content and interaction.
 
 Users can:
 
-- Ask questions
-- Share knowledge
-- Create educational and general content
-- Post text, images, and videos
-- Reply using different media formats
-- Search and discover knowledge
-- Find unanswered questions
-- Follow useful users and content
-- Build reputation through their contributions
+- Ask questions and share answers.
+- Publish educational and general content.
+- Share text, images, and videos.
+- Reply using multiple media formats.
+- Discover relevant knowledge.
+- Find and participate in discussions.
+- Follow users and useful content.
+- Build reputation through meaningful contributions.
 
 The idea is simple:
 
-> **Knowledge doesn't always fit into one format.**
+> Knowledge doesn't always fit into one format.
 
-A question may need a written explanation.
+A question may need a written explanation. A concept may be easier to understand with an image. A technical demonstration may work better as a video.
 
-A concept may be easier to understand with an image.
-
-A tutorial or demonstration may work better as a video.
-
-Knowzup is designed to support these different forms of communication in one platform.
+Knowzup aims to bring these different forms of knowledge sharing together in one platform.
 
 ---
 
-# ✨ Core Features
+# ✨ Core Features & Engineering
 
-## 📝 Flexible Content System
+## 📝 1. Flexible Content Architecture
 
-Users can create different types of content, including:
+Developed a content system supporting multiple content types:
 
 - Questions
 - Answers
@@ -290,34 +78,29 @@ Users can create different types of content, including:
 - Image content
 - Video content
 
-The goal is to allow users to choose the format that best fits what they want to communicate.
+The architecture supports different content formats while maintaining structured content organization.
 
----
+## 💬 2. Multimedia Reply System
 
-## 💬 Multimedia Replies
-
-Replies can contain:
+Replies support:
 
 - Text
 - Images
 - Videos
 
-This makes it possible to explain something with more than just text.
+Designed to make explanations more expressive and practical.
 
-For example:
+Examples:
+- Explain programming problems with screenshots.
+- Demonstrate solutions through videos.
+- Explain concepts visually.
+- Provide detailed written answers.
 
-- Explain a programming problem with code and screenshots
-- Demonstrate a technical solution with a video
-- Explain a concept using an image
-- Provide a detailed written answer
+## 🔎 3. Search & Knowledge Discovery
 
----
+Built search infrastructure focused on helping users discover relevant content.
 
-## 🔎 Search & Knowledge Discovery
-
-Knowzup includes search infrastructure designed to help users discover relevant content.
-
-The system uses:
+Implemented concepts include:
 
 - Traditional search
 - Vector-based search
@@ -325,146 +108,138 @@ The system uses:
 - Content indexing
 - AI-assisted discovery
 
-The goal is to move beyond simple keyword matching and make related knowledge easier to discover.
+The objective is to move beyond basic keyword matching and improve content discovery through contextual relevance.
 
----
+## 🧠 4. AI Integration
 
-## 🧠 AI Integration
+Integrated AI capabilities into the platform to support knowledge discovery and content interaction.
 
-AI is integrated into parts of the platform where it can provide practical value.
+Features include:
 
-Current uses include areas such as:
+- AI-assisted initial responses.
+- Content analysis.
+- Search assistance.
+- Related content discovery.
+- Contextual suggestions.
 
-- Initial AI-assisted responses
-- Content assistance
-- Knowledge discovery
-- Search-related functionality
+AI is designed to complement user-generated knowledge rather than replace human contributions.
 
-AI is intended to support the platform rather than replace user-generated knowledge.
+## 🏆 5. Reputation & Contribution System
 
----
+Developed a reputation system that recognizes meaningful user contributions.
 
-## 🏆 Reputation & Contributions
+Implemented mechanisms include:
 
-Knowzup includes a reputation system based on user contributions and interactions.
+- Upvotes and downvotes.
+- Helpful content marking.
+- Accepted answers.
+- Reputation scoring.
+- User trust levels.
+- Contribution-based leaderboards.
 
-Users can build reputation through activities such as:
+The objective is to make useful contributions more discoverable and establish credibility through participation.
 
-- Helpful content
-- Accepted responses
-- Voting
-- Following
-- Other meaningful interactions
+## 🎥 6. Video Infrastructure
 
-The goal is to create useful signals around contributions and user activity.
+Developed video upload and playback infrastructure for user-generated content.
 
----
+Engineering considerations include:
 
-## 🔔 Notification System
+- Video upload management.
+- Efficient media delivery.
+- Playback performance.
+- Memory management.
+- Mobile-friendly playback.
+- Thumbnail handling.
 
-Built a notification system supporting:
+## 🔔 7. Notification Infrastructure
 
-- Push notifications
-- In-app notifications
-- Notification grouping
-- Background notification processing
-- Device token management
+Implemented notification systems supporting:
 
-The system also includes mechanisms for reducing duplicate and excessive notifications.
+- Push notifications.
+- In-app notifications.
+- Background notification processing.
+- Device token management.
+- Notification grouping.
 
----
+The system also considers duplicate notifications and unnecessary notification delivery.
 
-## 🎥 Video Infrastructure
+## 🛡️ 8. Authentication & Security
 
-Knowzup includes video upload and playback infrastructure designed for user-generated video content.
+Implemented application security mechanisms, including:
 
-The system focuses on:
+- JWT authentication.
+- Access and refresh token management.
+- Protected APIs.
+- Input validation.
+- Rate limiting.
+- User blocking.
+- Reporting and moderation.
+- Account deletion.
+- Admin controls.
 
-- Reliable uploads
-- Efficient video delivery
-- Playback performance
-- Memory management
-- Mobile-friendly experiences
+## 📊 9. Monitoring & Analytics
 
----
+Integrated Firebase services for production monitoring and application analytics.
 
-## 🛡️ Authentication & Security
+Includes:
 
-Implemented systems including:
+- Firebase Crashlytics.
+- Application analytics.
+- Crash monitoring.
+- Production issue tracking.
 
-- JWT authentication
-- Access and refresh tokens
-- Protected APIs
-- Input validation
-- Rate limiting
-- User blocking
-- Reporting and moderation
-- Account deletion
-- Admin controls
-
-Security and data validation are considered throughout the application rather than being added only at the end.
-
----
-
-## 📊 Monitoring & Analytics
-
-Knowzup uses Firebase services for application monitoring and analytics, including:
-
-- Firebase Crashlytics
-- Analytics
-- Production crash monitoring
-
-These systems help identify problems that may not appear during development or testing.
+These systems help identify problems that may not appear during development.
 
 ---
 
 # ⚙️ Additional Features
 
-- Google One Tap / Google Sign-In
-- Email authentication
-- User profiles
-- Channel pages
-- Follow system
-- Save/bookmark functionality
-- Reporting system
-- User blocking
-- Feedback system
-- Account management
-- Dark and light themes
-- Search
-- Notifications
-- Public web pages
-- Technical SEO infrastructure
-- Server-rendered content
-- And more
+- Google One Tap / Google Sign-In.
+- Email authentication.
+- User profiles.
+- Channel pages.
+- Follow system.
+- Save and bookmark functionality.
+- Reporting system.
+- User blocking.
+- Feedback system.
+- Account management.
+- Dark and light themes.
+- Push notifications.
+- Public web pages.
+- Technical SEO infrastructure.
+- Dynamic Open Graph metadata.
+- Server-side web functionality.
+- Application settings.
+- Help and support infrastructure.
 
 ---
 
 # 🛠️ Tech Stack
 
-## Frontend
+## Frontend & Mobile Development
 
 - React Native
 - Expo
-- TypeScript
 - JavaScript
+- TypeScript
 - React
 
-## Backend
+## Backend Development
 
 - Node.js
 - Express.js
 - REST APIs
 
-## Databases & Infrastructure
+## Database & Storage
 
 - MongoDB
-- MySQL
-- Redis
+- Cloud-based media storage
 
 ## Authentication & Security
 
-- JWT
+- JSON Web Tokens (JWT)
 - Access & Refresh Tokens
 - Rate Limiting
 - Input Validation
@@ -472,16 +247,16 @@ These systems help identify problems that may not appear during development or t
 
 ## AI & Search
 
+- Gemini API
 - Vector Embeddings
 - Semantic Search
-- Vector Search
-- AI-assisted features
+- AI-assisted Content Analysis
 
-## Development & Services
+## Development & Infrastructure
 
 - Firebase
-- Crashlytics
-- Analytics
+- Firebase Crashlytics
+- Firebase Analytics
 - Git
 - GitHub
 
@@ -489,46 +264,74 @@ These systems help identify problems that may not appear during development or t
 
 # 💻 What Building Knowzup Has Taught Me
 
-Building a real product alone has taught me that software engineering is much more than writing code.
+Building and maintaining a real-world application independently has taught me that software engineering involves much more than writing code.
 
-I've worked on:
+I've gained practical experience working with:
 
-- Backend architecture
-- API design
-- Database design
-- Authentication systems
-- Multimedia processing
-- Search systems
-- Notification infrastructure
-- Security
-- UI/UX
-- Performance optimization
-- Production debugging
-- Technical SEO
-- Product design
-- Scalability
+- Application architecture.
+- Backend and REST API design.
+- Database architecture.
+- Authentication systems.
+- Multimedia processing.
+- Search and information retrieval.
+- Notification infrastructure.
+- Application security.
+- UI/UX engineering.
+- Performance optimization.
+- Production debugging.
+- Technical SEO.
+- Product development.
+- Scalability considerations.
 
-One of the biggest lessons has been learning to think about the entire system instead of isolated features.
+One of the biggest lessons has been learning to think about the entire system rather than individual features.
 
-A seemingly simple feature can involve multiple layers of engineering.
-
-For example:
+For example, a seemingly simple video upload feature involves multiple engineering layers:
 
 ```text
-Video Upload
-    ↓
-Authentication
-    ↓
-Upload Management
-    ↓
-Storage
-    ↓
-Processing
-    ↓
-Database
-    ↓
-Video Delivery
-    ↓
-Playbackdge Platform
+          Video Upload
+               |
+        Authentication
+               |
+       Upload Management
+               |
+          Cloud Storage
+               |
+       Media Processing
+               |
+           Database
+               |
+         Video Delivery
+               |
+           Playback
+```
+
+Understanding how these components interact is an important part of building reliable software.
+
+---
+
+# 🎯 Currently Exploring
+
+- Better search and discovery systems.
+- AI-powered knowledge assistance.
+- Mobile application performance.
+- Backend architecture and scalability.
+- Multimedia processing and delivery.
+- Better product experiences.
+
+---
+
+# 📬 Connect With Me
+
+- **Website:** https://knowzup.com
+- **GitHub:** https://github.com/official-Hypercodez
+- **Email:** help.knowzup@gmail.com
+
+---
+
+<div align="center">
+
+### Building ideas into real-world software, one system at a time.
+
+**Designed, developed & maintained independently by Sachin Siddhartha.**
 
 </div>
